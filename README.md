@@ -4,7 +4,7 @@ Review uncommitted changes against HEAD in Neovim.
 
 ## Usage
 
-`:OpenDiff` opens a tab with the changed files on the left. The selected file opens in full, with added lines highlighted and removed lines shown inline above them.
+`<leader>gd` or `:OpenDiff` opens a tab with the changed files on the left. The selected file opens in full, with added lines highlighted and removed lines shown inline above them.
 
 | Key | Action |
 |---|---|
@@ -17,5 +17,5 @@ Review uncommitted changes against HEAD in Neovim.
 With lazy.nvim:
 
 ```lua
-{ dir = "~/jick/open-source/opendiff.nvim", cmd = "OpenDiff" }
+{ "julio-Cortes/opendiff.nvim" }
 ```
